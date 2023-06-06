@@ -13,3 +13,4 @@ Welcome to the Server Utilities wiki!
 * [[Optional Features]]
 * [[Loops]]
 * [[Player Registration]]
+* [[Uninstalling]]
