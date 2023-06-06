@@ -1,0 +1,7 @@
+To uninstall Server Utilities, use run the function <code>server_utils:uninstall</code>. This will remove all the entities and scoreboard objectives associated with Server Utilities and will attempt to disable the data pack.
+
+If the data pack is disabled successfully, the message "Successfully uninstalled Server Utilities!" will be displayed to the player who ran <code>server_utils:uninstall</code>. If unsuccessful, the message "Uninstalled Server Utilities but failed to disable the data pack. Please disable manually." will be displayed instead. If using the server console, use <code>datapack list</code> to see if Server Utilities was disabled.
+
+The success of uninstallation is based on whether the data pack has been renamed from its usual name (or potentially due to a bug in Server Utilities itself).
+
+If the disabling of the pack was unsuccessful, it can be disabled manually by running  the appropriate <code>datapack disable</code> command.
