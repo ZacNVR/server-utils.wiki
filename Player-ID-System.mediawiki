@@ -1,0 +1,3 @@
+The Player ID system is a major feature of Server Utilities. It assigns each player a unique value on the scoreboard objective <code>player_id</code>.
+
+The <code>player_id</code> objective is created and maintained by Server Utilities and should NOT be written to by other data packs. <code>player_id</code> can be freely read from, but it is not designed to be written to. If you wish to associate entities with players based on their ID, use the <code>owner_id</code> objective instead.
