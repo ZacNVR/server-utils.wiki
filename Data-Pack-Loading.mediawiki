@@ -1,0 +1,7 @@
+Server Utilities has two major function tags that are related to data pack loading.
+
+<code>#server_utils:load</code> is run when Server Utilities has loaded all its necessary scoreboard objectives, but before checking for any required [[Optional Features]].
+
+<code>#server_utils:spawn_loaded</code> is run after the spawn chunk has loaded, including any entities within the spawn chunk. In versions prior to Minecraft 1.19.4, this tag runs one second after the data pack has loaded, which could run before the chunk has loaded on slow-loading servers.
+
+<code>#server_utils:spawn_loaded</code> is useful if you're trying to ensure a spawn-locked entity doesn't exist before you summon it. See [[World Spawn Tracking]] for creating spawn-locked entities.
