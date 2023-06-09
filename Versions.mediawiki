@@ -1,3 +1,12 @@
+This article explains Server Utilities’ version system.
+
 == Which Version Should You Download? ==
+All versions of Server Utilities support Minecraft 1.17 and above.
+
+The latest download is v2.0.4. However, if you are not running Minecraft 1.19.4 and have not used Player ID (old version of Server Utils), then v2.0.2 is probably better since it is slightly more efficient.
 
 == Version Numbering ==
+The pack’s versions have a 3-digit numbering system.
+* An increase in the first number represents a major overhaul or any removals of features. It is possible that any packs that rely on Server Utilities may break as a result.
+* An increase in the second number represents feature additions.
+* An increase in the third digit represents bug fixes or other improvements.
