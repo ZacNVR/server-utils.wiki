@@ -1,4 +1,9 @@
-Each player is assigned a player-tracking marker. This marker has a score in the `owner_id` objective equal to that player's [[Player ID|Player ID System]] (stored in the `player_id` objective). Each of these markers has the tag `player_tracker`. These markers can be used to store information about a player that is maintained across username changes.
+Server Utilities assigns each player a player-tracking marker. These can be used to store data related to a player that is maintained across name changes.
+
+## Properties
+Player-tracking markers have a score in the `owner_id` objective equal to their player's [[Player ID|Player ID System]] (stored in the `player_id` objective). 
+
+Each of these markers also has the tag `player_tracker`, and thus can be referred to using `@e[type=marker,tag=player_tracker]`.
 
 ## Spawning
 The spawning of player-tracking marker is handled entirely by Server Utilities. A new marker is spawned for each new player that joins the server. If a player changes their username, they are not spawned a new marker, but maintain their old one.
