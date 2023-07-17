@@ -1,9 +1,9 @@
 This article explains Server Utilities’ version system.
 
 ## Which Version Should You Download?
-The latest download is v2.1.0, which supports Minecraft 1.18 and above.
+The latest download is recommended, which is currently v2.1.0. It supports Minecraft 1.18 and above.
 
-For Minecraft 1.17-1.17.1, one can use Player ID v1.2.1.
+For Minecraft 1.17-1.17.1, one can use Player ID v1.2.1, though it lacks many newer features.
 
 ## Version Numbering
 The pack’s versions have a 3-digit numbering system.
