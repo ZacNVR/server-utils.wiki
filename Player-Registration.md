@@ -20,12 +20,12 @@ Registration levels allow server owners to add more features over time, applying
 
 Let's say you add a data pack which gives players some special item upon joining, say a diamond. This would be a feature of registration level 1, and the following command would be run in a function tagged with `#server_utils:register_player`.
 ```mcfunction
-execute if score @s registration_level matches 1.. run give @s diamond
+execute unless score @s registration_level matches 1.. run give @s diamond
 ```
 
 Let's suppose at a later time, you also want to give players a score of 100 in an objective called `money`. This would be a feature of registration level 2, and so the registration level should be increased in the configuration menu. The following command would be run in a function tagged with `#server_utils:register_player`.
 ```mcfunction
-execute if score @s registration_level matches 2.. run scoreboard players set @s money 100
+execute unless score @s registration_level matches 2.. run scoreboard players set @s money 100
 ```
 
 Registration level is then updated by Server Utilities after calling `#server_utils:register_player`.
