@@ -1,9 +1,11 @@
-Server Utilities has a few optional features which can be turned on and off at will or can be forcibly enabled by data packs. Namely, these features include [[Loops]], the [[Player Registration]] system and the [[Player ID|Player ID System]] triggers.
+Server Utilities has a few optional features which can be turned on and off at will or can be forcibly enabled by data packs. Namely, these features include [[loops|Loops]], the [[player registration|Player Registration]] system and the [[player ID|Player ID System]] triggers.
 
 ## Configuration menu
 Server Utilities has a chat-based configuration menu that can be opened by running the function `server_utils:config`.
 
 Opening this menu will enable you to turn any optional feature on or off and change the current registration level. All features are off by default and registration level is set to 1.
+
+![In-game configuration menu](https://github.com/user-attachments/assets/45ac89ba-f45b-4992-a64d-3a198f62d8b9)
 
 ### Turning off required features
 Data packs can forcibly enable optional features (see below). If this is the case, the on button will appear orange in the configuration menu.
@@ -25,3 +27,4 @@ scoreboard players add <feature> required_configs 1
 |Player registration|`registration`|
 
 Note that the player ID triggers cannot be forcibly enabled, since they are meant as server features and are not for data pack creators.
+
