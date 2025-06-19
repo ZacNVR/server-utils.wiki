@@ -7,6 +7,9 @@ The following article contains all the features of Server Utilities intended to 
 |`server_utils:clear_inventory`|Run as a player to clear and store their inventory.|[[Inventory Clearing and Restoring]]|
 |`server_utils:restore_inventory`|Run as a player to restore their inventory (if it was previously cleared by `server_utils:clear_inventory`).|[[Inventory Clearing and Restoring]]|
 |<code>server_utils:uninstall</code>|Removes all entities and scoreboard objectives related to Server Utilities and attempts to disable the data pack.|[[Uninstalling]]|
+|`server_utils:fix_text/block`|Upgrade JSON text stored in block NBT.|[[Text-fixing macros]]|
+|`server_utils:fix_text/entity`|Upgrade JSON text stored in entity NBT.|[[Text-fixing macros]]|
+|`server_utils:fix_text/storage`|Upgrade JSON text stored in command storage NBT.|[[Text-fixing macros]]|
 
 ## Function Tags
 |Function tag|Description|Article|
