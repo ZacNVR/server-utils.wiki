@@ -11,6 +11,7 @@ Welcome to the Server Utilities wiki! This wiki is aimed to be a source of docum
 - [[Username Change Detection]]
 - [[Inventory Clearing and Restoring]]
 - [[World Spawn Tracking]]
+- [[Text-fixing macros]]
 - [[Optional Features]]
 - [[Loops]]
 - [[Player Registration]]
