@@ -13,7 +13,7 @@ Player IDs are assigned in increasing numeric order, i.e. the first player to jo
 ## Note on Scoreboard Objectives
 The `player_id` objective is created and maintained by Server Utilities and should NOT be written to by other data packs. `player_id` can be freely read from, but it is not designed to be written to. If you wish to associate entities with players based on their ID, use the `owner_id` objective instead.
 
-This is recommended to ensure that the `player_id` objective can be displayed cleaning to the sidebar and to ensure there are no conflicts with other data packs.
+This is recommended to ensure that the `player_id` objective can be displayed cleanly to the sidebar and to ensure there are no conflicts with other data packs.
 
 ## Triggers
 There are three triggers associated with the player ID system. They are all [[Optional Features]], individually configurable in the configuration menu (by running `/function server_utils:config`).
